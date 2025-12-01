@@ -1,4 +1,4 @@
-## Hi there 👋
+Iniciante em cibersegurança, explorando fundamentos de redes, sistemas operacionais e segurança da informação. Interessado em entender vulnerabilidades, aprender técnicas de defesa e desenvolver projetos práticos para aprimorar habilidades. Focado em estudo contínuo, ética e boas práticas na proteção de sistemas e dados.
 
 <!--
 **victoralvim/victoralvim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
